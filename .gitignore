@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+myVenv/
+lightning_logs/
+.env
+.ipynb_checkpoints/

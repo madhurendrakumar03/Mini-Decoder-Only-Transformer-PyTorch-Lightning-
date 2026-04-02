@@ -1,0 +1,33 @@
+(myVenv) E:\MadhuSampleFolder\Projects\MINI DECODER ONLY TRANSFORMER>python main.py                     
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+E:\MadhuSampleFolder\Projects\MINI DECODER ONLY TRANSFORMER\myVenv\lib\site-packages\pytorch_lightning\trainer\connectors\logger_connector\logger_connector.py:76: Starting from v1.9.0, `tensorboardX` has been removed as a dependency of the `pytorch_lightning` package, due to potential conflicts with other packages in the ML ecosystem. For this reason, `logger=True` will use `CSVLogger` as the default logger, unless the `tensorboard` or `tensorboardX` packages are found. Please `pip install lightning[extra]` or one of them to enable TensorBoard support by default    
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.   
+
+  | Name           | Type             | Params | Mode  | FLOPs
+--------------------------------------------------------------------
+0 | we             | Embedding        | 10     | train | 0
+1 | pe             | PositionEncoding | 0      | train | 0
+2 | self_attention | Attention        | 12     | train | 0
+3 | fc_layer       | Linear           | 15     | train | 0
+4 | loss           | CrossEntropyLoss | 0      | train | 0
+--------------------------------------------------------------------
+37        Trainable params
+0         Non-trainable params
+37        Total params
+0.000     Total estimated model params size (MB)    
+8         Modules in train mode
+0         Modules in eval mode
+0         Total Flops
+E:\MadhuSampleFolder\Projects\MINI DECODER ONLY TRANSFORMER\myVenv\lib\site-packages\pytorch_lightning\utilities\_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+E:\MadhuSampleFolder\Projects\MINI DECODER ONLY TRANSFORMER\myVenv\lib\site-packages\pytorch_lightning\trainer\connectors\data_connector.py:434: The 'train_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=11` in the `DataLoader` to improve performance.
+E:\MadhuSampleFolder\Projects\MINI DECODER ONLY TRANSFORMER\myVenv\lib\site-packages\pytorch_lightning\loops\fit_loop.py:317: The number of training batches (2) is smaller than the logging interval Trainer(log_every_n_steps=50). Set a lower value for log_every_n_steps if you want to see logs for the training epoch.
+Epoch 29: 100%|█| 2/2 [00:00<00:00, 153.69it/s, v_n`Trainer.fit` stopped: `max_epochs=30` reached.      
+Epoch 29: 100%|█| 2/2 [00:00<00:00, 41.16it/s, v_nu
+Predicted Tokens:
+
+         awesome
+         <EOS>
+
+(myVenv) E:\MadhuSampleFolder\Projects\MINI DECODER ONLY TRANSFORMER>

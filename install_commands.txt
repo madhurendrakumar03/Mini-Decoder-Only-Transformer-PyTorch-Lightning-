@@ -1,0 +1,6 @@
+python -m venv myVenv
+myVenv\Scripts\activate
+pip install torch
+pip install pytorch_lightning
+pip freeze > requirements.txt
+python main.py
